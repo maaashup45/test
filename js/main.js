@@ -14,3 +14,5 @@ detailsModal.addEventListener("show.bs.modal", (event) => {
 });
 
 document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+console.log('App initialized');
