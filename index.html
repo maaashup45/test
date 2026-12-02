@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1d2b45">
+    <meta
+      name="description"
+      content="Афиша IT Campus: хакатоны, мастер-классы, соревнования и встречи."
+    >
+    <title>IT Campus: мероприятия</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+      <div class="container-fluid px-3 px-lg-4">
+        <a class="navbar-brand" href="#home">IT Campus</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link active" aria-current="page" href="#home">Главная</a>
+            <a class="nav-link" href="#events">Мероприятия</a>
+            <a class="nav-link" href="#about">Вопросы</a>
+            <a class="nav-link" href="#contacts">Контакты</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="hero-section text-center" id="home">
+        <div class="container-fluid px-3">
+          <h1>Твой старт в мире IT</h1>
+          <p>Хакатоны, мастер-классы и соревнования для студентов.</p>
+          <a class="btn btn-primary btn-lg hero-button" href="#events">Выбрать мероприятие</a>
+        </div>
+      </header>
+
+      <section class="container-fluid px-3 px-lg-4 pt-3" aria-label="Объявление">
+        <div class="alert alert-success event-announcement d-flex align-items-center gap-3 mb-0" role="status">
+          <svg class="announcement-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9.25"></circle>
+            <path d="M12 10.5v5"></path>
+            <circle class="announcement-icon-dot" cx="12" cy="7.5" r=".7"></circle>
+          </svg>
+          <p class="mb-0">Регистрация на новые мероприятия открыта!</p>
+        </div>
+      </section>
+
+      <section class="events-section py-4" id="events">
+        <div class="container-fluid px-3 px-lg-4">
+          <h2 class="section-title text-center">Предстоящие мероприятия</h2>
+          <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="Code the Future"
+                data-category="Хакатон"
+                data-date="15 декабря 2026"
+                data-description="Командная разработка IT-проекта за 48 часов."
+                aria-labelledby="event-title-code event-category-code"
+                aria-describedby="event-description-code event-date-code"
+              >
+                <span class="event-art event-art--code" aria-hidden="true">
+                  <span class="event-code-mark">&lt;/&gt;</span>
+                  <span class="event-code-window">
+                    <span class="event-code-line"></span>
+                    <span class="event-code-line"></span>
+                    <span class="event-code-line"></span>
+                  </span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-code" role="heading" aria-level="3">Code the Future</span>
+                  <span class="badge event-category" id="event-category-code">Хакатон</span>
+                  <span class="event-card-description" id="event-description-code">Командная разработка IT-проекта за 48 часов.</span>
+                  <time class="event-date" id="event-date-code" datetime="2026-12-15">15 декабря 2026</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="AI Workshop"
+                data-category="Мастер-класс"
+                data-date="20 декабря 2026"
+                data-description="Практическое занятие по работе с AI-инструментами."
+                aria-labelledby="event-title-ai event-category-ai"
+                aria-describedby="event-description-ai event-date-ai"
+              >
+                <span class="event-art event-art--ai" aria-hidden="true">
+                  <span class="event-ai-mark">AI</span>
+                  <span class="event-ai-network">
+                    <span class="event-ai-node event-ai-node--one"></span>
+                    <span class="event-ai-node event-ai-node--two"></span>
+                    <span class="event-ai-node event-ai-node--three"></span>
+                    <span class="event-ai-node event-ai-node--four"></span>
+                  </span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-ai" role="heading" aria-level="3">AI Workshop</span>
+                  <span class="badge event-category" id="event-category-ai">Мастер-класс</span>
+                  <span class="event-card-description" id="event-description-ai">Практическое занятие по работе с AI-инструментами.</span>
+                  <time class="event-date" id="event-date-ai" datetime="2026-12-20">20 декабря 2026</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="Code Battle"
+                data-category="Соревнование"
+                data-date="10 января 2027"
+                data-description="Задачи на алгоритмы, логику и программирование."
+                aria-labelledby="event-title-battle event-category-battle"
+                aria-describedby="event-description-battle event-date-battle"
+              >
+                <span class="event-art event-art--battle" aria-hidden="true">
+                  <span class="event-battle-bracket">&lt;</span>
+                  <span class="event-battle-versus">VS</span>
+                  <span class="event-battle-bracket">&gt;</span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-battle" role="heading" aria-level="3">Code Battle</span>
+                  <span class="badge event-category" id="event-category-battle">Соревнование</span>
+                  <span class="event-card-description" id="event-description-battle">Задачи на алгоритмы, логику и программирование.</span>
+                  <time class="event-date" id="event-date-battle" datetime="2027-01-10">10 января 2027</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="SQL Challenge"
+                data-category="Практический конкурс"
+                data-date="18 января 2027"
+                data-description="Практика запросов и поиска ответов в данных."
+                aria-labelledby="event-title-sql event-category-sql"
+                aria-describedby="event-description-sql event-date-sql"
+              >
+                <span class="event-art event-art--sql" aria-hidden="true">
+                  <span class="event-sql-query">SELECT *</span>
+                  <span class="event-sql-lines">
+                    <span>FROM data</span>
+                    <span>WHERE ...</span>
+                  </span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-sql" role="heading" aria-level="3">SQL Challenge</span>
+                  <span class="badge event-category" id="event-category-sql">Практический конкурс</span>
+                  <span class="event-card-description" id="event-description-sql">Практика запросов и поиска ответов в данных.</span>
+                  <time class="event-date" id="event-date-sql" datetime="2027-01-18">18 января 2027</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="Web Design"
+                data-category="Конкурс веб-дизайна"
+                data-date="1 февраля 2027"
+                data-description="Создание макета сайта с понятной навигацией."
+                aria-labelledby="event-title-design event-category-design"
+                aria-describedby="event-description-design event-date-design"
+              >
+                <span class="event-art event-art--design" aria-hidden="true">
+                  <span class="event-browser">
+                    <span class="event-browser-bar">
+                      <span></span><span></span><span></span>
+                    </span>
+                    <span class="event-browser-layout">
+                      <span></span><span></span><span></span>
+                    </span>
+                  </span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-design" role="heading" aria-level="3">Web Design</span>
+                  <span class="badge event-category" id="event-category-design">Конкурс веб-дизайна</span>
+                  <span class="event-card-description" id="event-description-design">Создание макета сайта с понятной навигацией.</span>
+                  <time class="event-date" id="event-date-design" datetime="2027-02-01">1 февраля 2027</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <button
+                class="card event-card h-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#detailsModal"
+                data-title="IT Meetup"
+                data-category="Встреча специалистов"
+                data-date="12 февраля 2027"
+                data-description="Разговор о работе в IT и знакомство с участниками сообщества."
+                aria-labelledby="event-title-meetup event-category-meetup"
+                aria-describedby="event-description-meetup event-date-meetup"
+              >
+                <span class="event-art event-art--meetup" aria-hidden="true">
+                  <span class="event-people">
+                    <span class="event-person"></span>
+                    <span class="event-person"></span>
+                    <span class="event-person"></span>
+                  </span>
+                </span>
+                <span class="card-body d-flex flex-column">
+                  <span class="card-title event-card-title" id="event-title-meetup" role="heading" aria-level="3">IT Meetup</span>
+                  <span class="badge event-category" id="event-category-meetup">Встреча специалистов</span>
+                  <span class="event-card-description" id="event-description-meetup">Разговор о работе в IT и знакомство с участниками сообщества.</span>
+                  <time class="event-date" id="event-date-meetup" datetime="2027-02-12">12 февраля 2027</time>
+                  <span class="btn btn-primary event-card-action mt-auto" aria-hidden="true">Подробнее</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section py-4" id="about">
+        <div class="container-fluid px-3 px-lg-4">
+          <h2 class="section-title text-center">Часто задаваемые вопросы</h2>
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answerOne" aria-expanded="true" aria-controls="answerOne">
+                  Кто может участвовать?
+                </button>
+              </h3>
+              <div id="answerOne" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                <div class="accordion-body">В учебных мероприятиях могут участвовать студенты, интересующиеся IT.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answerTwo" aria-expanded="false" aria-controls="answerTwo">
+                  Нужно ли иметь опыт программирования?
+                </button>
+              </h3>
+              <div id="answerTwo" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body">Требования зависят от мероприятия. Для части событий достаточно интереса к теме.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answerThree" aria-expanded="false" aria-controls="answerThree">
+                  Как узнать о новых мероприятиях?
+                </button>
+              </h3>
+              <div id="answerThree" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body">Новые события будут появляться в этой афише.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="container-fluid px-3 px-lg-4">
+        <div class="footer-main">
+          <div>
+            <a class="footer-brand" href="#home">IT Campus</a>
+            <p class="mb-0">Адаптивная афиша IT-мероприятий на Bootstrap 5.3.9.</p>
+          </div>
+          <nav class="footer-links" aria-label="Ссылки в подвале">
+            <a href="#events">Мероприятия</a>
+            <a href="#about">Вопросы</a>
+            <a href="#home">Наверх</a>
+          </nav>
+        </div>
+        <p class="footer-bottom mb-0">© <span id="currentYear">2026</span> IT Campus</p>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <p class="modal-category mb-1" id="modalCategory"></p>
+              <h2 class="modal-title fs-5" id="detailsModalLabel">Информация о мероприятии</h2>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <p id="modalDescription" class="mb-2"></p>
+            <p id="modalDate" class="event-date mb-0"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-success" data-bs-dismiss="modal">Закрыть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
